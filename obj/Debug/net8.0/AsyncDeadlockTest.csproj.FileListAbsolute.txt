@@ -1,0 +1,14 @@
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\obj\Debug\net8.0\AsyncDeadlockTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\obj\Debug\net8.0\AsyncDeadlockTest.AssemblyInfoInputs.cache
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\obj\Debug\net8.0\AsyncDeadlockTest.AssemblyInfo.cs
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\obj\Debug\net8.0\AsyncDeadlockTest.csproj.CoreCompileInputs.cache
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\bin\Debug\net8.0\AsyncDeadlockTest.exe
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\bin\Debug\net8.0\AsyncDeadlockTest.deps.json
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\bin\Debug\net8.0\AsyncDeadlockTest.runtimeconfig.json
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\bin\Debug\net8.0\AsyncDeadlockTest.dll
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\bin\Debug\net8.0\AsyncDeadlockTest.pdb
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\obj\Debug\net8.0\AsyncDeadlockTest.dll
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\obj\Debug\net8.0\refint\AsyncDeadlockTest.dll
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\obj\Debug\net8.0\AsyncDeadlockTest.pdb
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\obj\Debug\net8.0\AsyncDeadlockTest.genruntimeconfig.cache
+C:\Users\AMOR\Documents\Practivando\.net\AsyncDeadlockTest\obj\Debug\net8.0\ref\AsyncDeadlockTest.dll
